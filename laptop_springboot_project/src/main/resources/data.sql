@@ -1,0 +1,3 @@
+-- insert into laptop(id,name,price,ram) values (30,'dell',4500,8);
+-- insert into laptop(id,name,price,ram) values (31,'lenovo',50000,12);
+-- insert into laptop(id,name,price,ram) values (32,'mac',90000,24);
