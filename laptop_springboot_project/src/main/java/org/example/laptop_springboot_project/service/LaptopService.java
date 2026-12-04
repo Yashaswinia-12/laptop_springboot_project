@@ -14,7 +14,7 @@ public class LaptopService {
     @Autowired
     private LaptopRepo repo;
 
-    // Save laptop
+    // Save laptop~
     public void save(Laptop lap) {
         repo.save(lap);
     }
