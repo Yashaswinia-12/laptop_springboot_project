@@ -1,3 +1,0 @@
--- insert into employee(id,name,age,sal) values (20,'yashaswini',22,60000);
--- insert into employee(id,name,age,sal) values (22,'yashu',23,70000);
--- insert into employee(id,name,age,sal) values (23,'yash',25,65000);
